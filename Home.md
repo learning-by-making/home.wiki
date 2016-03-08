@@ -22,6 +22,7 @@ Scrum (like) methodology. The dynamic team we expected to have for this project 
 ## What is the project about?
 The general idea is to create an app to create list of resources (e.g. best movies 2015, worst programming language). This list can be embedded, rated and filtered. The idea comes out from the increasing diffusion of listicles. Although many bookmark solutions are out there, there is the need of a simple and clean way to let everyone share the same list. Everything should be mobile first.Low priority
 Features
+
 **High Priority**
 * I want to be able to embed the list in any site
 * I want to vote one or more resources in the list with one touch (twitter hearth)
