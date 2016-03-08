@@ -2,6 +2,8 @@
 ## Introduction 
 This project is meant to experiment a collaborative and distributed methodology to create web apps, while in the same moment learning technologies and methodologies that make it possible to create solid and easy to extend web solutions. The whole project will be based on the concept of simplicity and will be released as open source.
 
+(<a href='https://docs.google.com/document/d/1xN99BeFlhhNHEJMDsrpCChWiHmvOH9KXmnzDQTJh_v8/' target='_blank'>Calls digest</a>)
+
 ## Who
 Open to everyone at the moment (of this writing) the team is made up by 20 people with different experiences and different skills. This team was responding at the "call for action" published in the ruby-it mailing list and it's planning to include any other people who want to learn by doing.
 
