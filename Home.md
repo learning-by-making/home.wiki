@@ -11,3 +11,10 @@ Scrum (like) methodology. The dynamic team we expected to have for this project 
 * Self organizing teams through short iterations and small commitments (in time).
 * People will focus on a single technology at time (e.g. API or React or Docker). There are no cross functional teams (this may be the biggest difference with Scrum).
 * To overcome to the absence of cross functional teams, communication should have a clear and solid strategy (important a clear channel definition on Slack).
+
+## Tools
+* Calls: Discord App. Makes it possible to talk with unlimited number of people (unluckily it does not have video).
+* Communication: Slack. Share communications between the team through the definition of channels focusing on specific topics (remove overhead, let people focus on specific topics).
+* Project organization: Trello. A single place where to see see everything about the project (e.g. backlog, user stories, acceptance criterias).
+* Repo: Github. Collaboration, code review, and code management. Git-flow is the used branching model to simplify the code development.
+* Blog: Medium.
