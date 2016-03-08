@@ -16,6 +16,7 @@ Divided by topic
 ### User stories
 
 ### Api
+* [JSON api overview](https://docs.google.com/document/d/15kDCAGtrSvOte4s8UAw64Raqt7HP8wFkOeK0crIYUmM/)
 * [JSON Api specification](http://jsonapi.org/)
 * [UUID vs GUIDs - CodingHorror](http://blog.codinghorror.com/primary-keys-ids-versus-guids/)
 * [UUID vs GUIDs - StackOverflow](http://stackoverflow.com/questions/45399/advantages-and-disadvantages-of-guid-uuid-database-keys)
